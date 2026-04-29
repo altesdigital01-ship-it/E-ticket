@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410784240556",
+    "project_id": "e-ticket-17987",
+    "storage_bucket": "e-ticket-17987.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410784240556:android:621f9858141f1d774ca009",
+        "android_client_info": {
+          "package_name": "com.e_ticket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChQcEgOcIuF_-WOMRyoSbMyfkGua4fM-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
